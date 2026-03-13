@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette – medieval parchment & stone -->
+    <color name="gold">#C9A84C</color>
+    <color name="gold_dim">#7A5E2A</color>
+    <color name="brown">#5C3D1E</color>
+    <color name="brown_dark">#3D2814</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#120D05</color>
+    <color name="card_bg">#1E1408</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F0E0C0</color>
+    <color name="text_secondary">#9A7E50</color>
+    <color name="label">#6B5535</color>
+
+    <!-- UI elements -->
+    <color name="divider">#2E2010</color>
+
+    <!-- System theme colors -->
+    <color name="colorPrimary">#5C3D1E</color>
+    <color name="colorPrimaryVariant">#3D2814</color>
+    <color name="colorOnPrimary">#F0E0C0</color>
+    <color name="colorSecondary">#C9A84C</color>
+    <color name="colorOnSecondary">#120D05</color>
+    <color name="colorSurface">#1E1408</color>
+    <color name="colorOnSurface">#F0E0C0</color>
+</resources>

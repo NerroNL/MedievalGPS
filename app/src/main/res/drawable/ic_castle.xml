@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Castle silhouette – 100×100 viewport.
+  Shape: two flanking towers with battlements, a taller centre keep,
+  connecting curtain walls, and an arched gate.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!--
+      Single path that traces the full castle outline (filled).
+      Battlements on left tower, right tower, and centre keep.
+      Curtain walls connect everything. Arched gate cut out below.
+    -->
+
+    <!-- Castle body (filled gold) -->
+    <path
+        android:fillColor="#C9A84C"
+        android:pathData="
+          M 5,90
+          L 5,42
+          L 5,32  L 10,32 L 10,37 L 15,37 L 15,32 L 20,32 L 20,42
+          L 28,42 L 28,62
+          L 35,62 L 35,26
+          L 35,15  L 40,15 L 40,21 L 45,21 L 45,15 L 50,15 L 50,21 L 55,21 L 55,15 L 60,15 L 60,21 L 65,21 L 65,26
+          L 65,62 L 72,62 L 72,42
+          L 80,42 L 80,32 L 85,32 L 85,37 L 90,37 L 90,32 L 95,32 L 95,42
+          L 95,90
+          Z" />
+
+    <!-- Arched gate (background colour cutout) -->
+    <path
+        android:fillColor="#120D05"
+        android:pathData="M 43,90 L 43,68 Q 50,60 57,68 L 57,90 Z" />
+
+    <!-- Left-tower window -->
+    <path
+        android:fillColor="#120D05"
+        android:pathData="M 11,52 L 11,62 L 19,62 L 19,52 Q 15,48 11,52 Z" />
+
+    <!-- Right-tower window -->
+    <path
+        android:fillColor="#120D05"
+        android:pathData="M 81,52 L 81,62 L 89,62 L 89,52 Q 85,48 81,52 Z" />
+
+    <!-- Centre-keep window -->
+    <path
+        android:fillColor="#120D05"
+        android:pathData="M 44,36 L 44,48 L 56,48 L 56,36 Q 50,31 44,36 Z" />
+
+</vector>

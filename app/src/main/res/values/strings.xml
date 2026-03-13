@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedievalGPS</string>
+    <string name="subtitle">Discover the medieval name of your location</string>
+
+    <!-- Buttons -->
+    <string name="btn_locate_me">Locate Me</string>
+    <string name="btn_save_key">Save API Key</string>
+
+    <!-- Status messages -->
+    <string name="hint_tap_to_locate">Tap \'Locate Me\' to discover your medieval location</string>
+    <string name="status_getting_location">Acquiring your position…</string>
+    <string name="status_identifying_location">Identifying your location…</string>
+    <string name="status_consulting_archives">Consulting the medieval archives…</string>
+
+    <!-- Labels -->
+    <string name="label_modern_location">Modern location</string>
+    <string name="label_medieval_location">Known in medieval times as</string>
+    <string name="coordinates_format">%.5f°, %.5f°</string>
+
+    <!-- API Key screen -->
+    <string name="title_api_key">Claude API Key</string>
+    <string name="api_key_description">Enter your Anthropic Claude API key to enable medieval
+        name lookups. You can obtain a key at console.anthropic.com.\n\nYour key is stored
+        locally on this device and never shared.</string>
+    <string name="hint_api_key">sk-ant-…</string>
+    <string name="msg_api_key_saved">API key saved</string>
+
+    <!-- Menu -->
+    <string name="menu_settings">Settings</string>
+
+    <!-- Errors -->
+    <string name="error_permission_denied">Location permission is required. Please grant it in Settings.</string>
+    <string name="error_location_not_found">Could not determine your location. Make sure GPS is enabled.</string>
+    <string name="error_geocoding_failed">Could not identify your location. Check your internet connection.</string>
+    <string name="error_medieval_lookup_failed">Could not retrieve medieval name. Check your API key and internet connection.</string>
+    <string name="error_no_api_key">No API key configured. Tap the menu ⋮ → Settings to add your Claude API key.</string>
+    <string name="error_generic">An error occurred: %1$s</string>
+
+    <!-- Accessibility -->
+    <string name="desc_castle_icon">Castle icon</string>
+</resources>
